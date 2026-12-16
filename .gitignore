@@ -1,5 +1,6 @@
 # Local backups, cloud artifacts, and pretrained weights/outputs
 local_archive/
+weights.zip
 code/resources/
 code/outputs/
 code/cache/
