@@ -1,0 +1,11 @@
+id,method,order,corrector,nfe,steps,images
+H35,Heun,2,yes,35,18,50000
+H15,Heun,2,yes,15,8,50000
+U15,UniPC,2,yes,15,14,50000
+H09,Heun,2,yes,9,5,50000
+U09,UniPC,2,yes,9,8,50000
+H21,Heun,2,yes,21,11,50000
+U21,UniPC,2,yes,21,20,50000
+U35,UniPC,2,yes,35,34,50000
+A15,UniPC,3,yes,15,14,50000
+P15,UniP,2,no,15,14,50000

@@ -1,0 +1,24 @@
+# Local backups, cloud artifacts, and pretrained weights/outputs
+local_archive/
+code/resources/
+code/outputs/
+code/cache/
+code/events.jsonl
+code/retry.csv
+code/measurements.csv
+code/*.log
+code/STOP
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
